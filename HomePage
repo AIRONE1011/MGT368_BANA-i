@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your Digital Marketing Partner for Business Growth">
+    <title>Agency Name | Digital Marketing Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <h1>BANA-i</h1>
+            <p>We Create What You Imagine</p>
+            <a href="#contact" class="btn btn-primary">Request a Free Consultation</a>
+        </div>
+    </section>
+
+    <!-- Our Services -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <img src="images/seo-icon.png" alt="SEO">
+                    <h3>Graphic Designing</h3>
+                    <p>Improve the way people see your brand, representing it's truest self.</p>
+                    <a href="#seo" class="btn btn-link">Learn more</a>
+                </div>
+                <div class="service-item">
+                    <img src="images/smm-icon.png" alt="SMM">
+                    <h3>Cinematography</h3>
+                    <p>Craft cinematic visuals that tell your story with emotion, depth, and breathtaking artistry.</p>
+                    <a href="#smm" class="btn btn-link">Learn more</a>
+                </div>
+                <div class="service-item">
+                    <img src="images/ppc-icon.png" alt="PPC">
+                    <h3>Video Editing</h3>
+                    <p>Transform raw footage into compelling stories with seamless cuts, vibrant pacing, and cinematic polish.</p>
+                    <a href="#ppc" class="btn btn-link">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Work -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2>Our Work</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="images/project1.jpg" alt="Project 1">
+                    <h3>Project Title</h3>
+                    <p>Brief description of the project and results.</p>
+                    <a href="#portfolio" class="btn btn-link">View</a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="images/project2.jpg" alt="Project 2">
+                    <h3>Project Title</h3>
+                    <p>Brief description of the project and results.</p>
+                    <a href="#portfolio" class="btn btn-link">View</a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="images/project3.jpg" alt="Project 3">
+                    <h3>Project Title</h3>
+                    <p>Brief description of the project and results.</p>
+                    <a href="#portfolio" class="btn btn-link">View</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial">
+                    <p>"[Agency Name] helped us grow our traffic by 200%. Their SEO strategy is top-notch!"</p>
+                    <cite>— Client Name, CEO of XYZ Corp</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Thanks to their Social Media campaigns, our brand awareness has skyrocketed. Highly recommend!"</p>
+                    <cite>— Client Name, Marketing Director of ABC Ltd</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Ready to take your digital marketing to the next level? Get in touch with us today.</p>
+            <a href="mailto:officialbanai.bd@gmail.com" class="btn btn-primary">Email Us</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 [BANA-i]. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
